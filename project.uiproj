@@ -1,0 +1,6 @@
+{
+  "Name": "Git_Check",
+  "ProjectType": "Process",
+  "Description": "Blank Process",
+  "MainFile": "Main.xaml"
+}
